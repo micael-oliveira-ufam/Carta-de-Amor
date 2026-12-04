@@ -62,7 +62,7 @@ const FINAL_PAGES=[
   ['Mesmo em meio a tantas brigas, você foi a única pessoa que eu realmente amei.'],
   ['E mesmo tentando esquecer... eu nunca esqueci.'],
   ['Como o Totoro, um personagem tão especial para mim, você deixa o meu mundo mais mágico, Abelinha.'],
-  ['Obrigado por cada momento: o Manaura, a areia da Ponta Negra, o sorvete de morango, o bolinho, o Caramelo pulando por perto e cada conversa sobre sonhos.'],
+  ['Obrigado por cada momento: o Manauara, a areia da Ponta Negra, o sorvete de morango, o bolinho, o Caramelo pulando por perto e cada conversa sobre sonhos.'],
   ['Para Altilane Braia,','minha Abelinha, minha Ursinha,','com todo o meu amor,','Micael Oliveira']
 ];
 /* ============================================================================ */
@@ -283,7 +283,7 @@ scenes.title={
 };
 scenes.title.draw0=scenes.title.draw;
 
-/* =====================  CAP. 1: MANAURA SHOPPING  ===================== */
+/* =====================  CAP. 1: MANAUARA SHOPPING  ===================== */
 (()=>{
   const trees=[[72,100,1],[132,106,0],[256,94,1],[292,152,0],[118,176,1]];
   const dreams=[{x:122,y:136,got:false},{x:230,y:98,got:false},{x:176,y:176,got:false}];
@@ -301,7 +301,7 @@ scenes.title.draw0=scenes.title.draw;
           R(wx+4,44,22,5,'#a8552f');R(wx+4,44,22,1,'#c9703f');disc(wx+9,43,3,'#3b9a45');disc(wx+16,42,3,'#4cae55');disc(wx+22,43,3,'#3b9a45');R(wx+12,40,1,1,'#ff9ec0');R(wx+19,39,1,1,'#ffe27a');}
         R(130,22,60,34,'#3d5a73');vgrad(134,24,52,32,[[0,'#6fa4bf'],[1,'#32506a']]);R(158,24,4,32,'#cfd9e0');
         for(let i=0;i<12;i++)R(130+i*5,22,5,8,i%2?'#2c5d4a':'#e8f1ea');R(128,29,64,2,'#1f4a3a');
-        R(96,8,128,13,'#2c5d4a');R(96,8,128,1,'#4a8a70');R(96,20,128,1,'#1f4a3a');txt('MANAURA SHOPPING',160,18,'#fff','center',7,FONT2,false);
+        R(96,8,128,13,'#2c5d4a');R(96,8,128,1,'#4a8a70');R(96,20,128,1,'#1f4a3a');txt('MANAUARA SHOPPING',160,18,'#fff','center',7,FONT2,false);
         R(0,52,W,4,'#b9a58a');
         for(let y=56;y<H;y+=16)for(let x=0;x<W;x+=16){R(x,y,16,16,((x+y)/16)%2?'#dccdab':'#d1bf9a');R(x,y,16,1,'rgba(255,255,255,.22)');R(x,y,1,16,'rgba(255,255,255,.12)');R(x,y+15,16,1,'rgba(0,0,0,.06)');}
         const r=mulberry(3);
@@ -313,8 +313,8 @@ scenes.title.draw0=scenes.title.draw;
         R(0,178,96,3,'#bba884');
         for(let i=0;i<5;i++){const px=14+i*17;R(px,57,14,6,'#8a5a36');R(px,57,14,1,'#a9703f');for(let k=0;k<4;k++)R(px+2+k*3,55-(k%2),2,2,['#ff6f91','#ffd54a','#fff','#ff9ec0'][k]);}
       });
-      banner('CAPÍTULO 1','Manaura Shopping — o primeiro encontro');
-      later(3.4,()=>say([{w:'',t:'Manaura Shopping. O nosso primeiro encontro.'},{w:'Micael',t:'Respira... é só uma conversa. Mas por que meu coração está tão acelerado?'},{w:'',t:'Colete os sonhos que flutuam entre as árvores e depois sente ao lado da Altilane.'}]));
+      banner('CAPÍTULO 1','Manauara Shopping — o primeiro encontro');
+      later(3.4,()=>say([{w:'',t:'Manauara Shopping. O nosso primeiro encontro.'},{w:'Micael',t:'Respira... é só uma conversa. Mas por que meu coração está tão acelerado?'},{w:'',t:'Colete os sonhos que flutuam entre as árvores e depois sente ao lado da Altilane.'}]));
     },
     update(dt){
       for(const b of bf){if(dist(b.x,b.y,b.tx,b.ty)<2){b.tx=100+rnd()*210;b.ty=75+rnd()*100;}b.x+=(b.tx-b.x)*dt*.6;b.y+=(b.ty-b.y)*dt*.6;}
